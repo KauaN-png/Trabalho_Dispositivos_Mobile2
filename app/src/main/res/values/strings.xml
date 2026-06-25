@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Sistema de Chamados</string>
+    <string name="nav_novo_chamado">Novo Chamado</string>
+    <string name="nav_listagem">Listagem de Chamados</string>
+    <string name="nav_estatisticas">Estatísticas</string>
+    <string name="nav_sobre">Sobre o Sistema</string>
+    <string name="menu_cadastrar">Cadastrar Chamado</string>
+    <string name="menu_salvar">Salvar</string>
+    <string name="label_titulo">Título do Chamado</string>
+    <string name="label_descricao">Descrição do Problema</string>
+    <string name="label_local">Local do Problema</string>
+    <string name="label_status">Status do Chamado</string>
+    <string name="status_aberto">Aberto</string>
+    <string name="status_andamento">Em andamento</string>
+    <string name="status_concluido">Concluído</string>
+    <string name="label_capturar_foto">Capturar Foto</string>
+    <string name="label_trocar_foto">Trocar Foto</string>
+    <string name="label_total">Total de Chamados</string>
+    <string name="label_abertos">Chamados Abertos</string>
+    <string name="label_andamento">Chamados em Andamento</string>
+    <string name="label_concluidos">Chamados Concluídos</string>
+    <string name="app_descricao">Sistema para registro e acompanhamento de chamados de problemas em ambiente corporativo.</string>
+    <string name="turma_label">Turma: 7° Período - Dispositivos Mobile</string>
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_abertos">Abertos</string>
+    <string name="filtro_andamento">Em andamento</string>
+    <string name="filtro_concluidos">Concluídos</string>
+    <string name="vazio_chamados">Nenhum chamado encontrado</string>
+    <string name="sem_foto">Sem foto</string>
+    <string name="integrante_nome">KauaN-png</string>
+    <string name="instituicao">IFSULDEMINAS</string>
+    <string name="navigation_drawer_open">Abrir navegação</string>
+    <string name="navigation_drawer_close">Fechar navegação</string>
+
+    <string-array name="status_array">
+        <item>Aberto</item>
+        <item>Em andamento</item>
+        <item>Concluído</item>
+    </string-array>
+</resources>

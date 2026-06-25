@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neutros -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Primária - Azul Profissional -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_light">#5E92F3</color>
+    <color name="primary_dark">#003C8F</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Paleta Secundária - Teal -->
+    <color name="secondary">#00897B</color>
+    <color name="secondary_light">#4EBAAA</color>
+    <color name="secondary_dark">#005B4F</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Superfície e Fundo -->
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="background">#F5F5F5</color>
+    <color name="on_background">#1C1B1F</color>
+
+    <!-- Erro -->
+    <color name="error">#D32F2F</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Cores para os status dos chamados (tema claro) -->
+    <color name="status_aberto_bg">#FFEBEE</color>
+    <color name="status_andamento_bg">#E3F2FD</color>
+    <color name="status_concluido_bg">#E8F5E9</color>
+    <color name="status_aberto_text">#C62828</color>
+    <color name="status_andamento_text">#1565C0</color>
+    <color name="status_concluido_text">#2E7D32</color>
+
+    <!-- Cores para os cards de estatísticas (tema claro) -->
+    <color name="card_total_bg">#BBDEFB</color>
+    <color name="card_abertos_bg">#FFCDD2</color>
+    <color name="card_andamento_bg">#BBDEFB</color>
+    <color name="card_concluidos_bg">#C8E6C9</color>
+    <color name="card_total_text">#1565C0</color>
+    <color name="card_abertos_text">#C62828</color>
+    <color name="card_andamento_text">#1565C0</color>
+    <color name="card_concluidos_text">#2E7D32</color>
+
+    <!-- Mantido para compatibilidade com código existente -->
+    <color name="status_aberto">@color/status_aberto_bg</color>
+    <color name="status_andamento">@color/status_andamento_bg</color>
+    <color name="status_concluido">@color/status_concluido_bg</color>
+    <color name="card_total">@color/card_total_bg</color>
+    <color name="card_abertos">@color/card_abertos_bg</color>
+    <color name="card_andamento">@color/card_andamento_bg</color>
+    <color name="card_concluidos">@color/card_concluidos_bg</color>
+    <color name="text_total">@color/card_total_text</color>
+    <color name="text_abertos">@color/card_abertos_text</color>
+    <color name="text_andamento">@color/card_andamento_text</color>
+    <color name="text_concluidos">@color/card_concluidos_text</color>
+</resources>
